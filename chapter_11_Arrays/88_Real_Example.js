@@ -3,12 +3,12 @@ console.log(browser.length)
 console.log(browser)
 
 
-browser.pop();//removes from end
+browser.pop();//removes from end - ["chrome","firefox","safari","opera"]
 console.log(browser)
 
 let removed=browser.shift()//removes from begin
-console.log(browser)
-console.log(removed)
+console.log(browser)//["firefox","safari","opera"]
+console.log(removed)//chrome
 
 //iterate over array
 console.log("iterate over array")

@@ -1,28 +1,31 @@
-let fruits=["banana","apple","cherry"]
+let fruits = ["banana", "apple", "cherry"]
 fruits.sort()
 console.log(fruits)
 
-let numbers=[3,1,4]
+let numbers = [3, 1, 4]
 numbers.sort()
 console.log(numbers)
 
-//lexicographic sorting
-let arrNum=[10,1,21,2,2]
-arrNum.sort()//lexical sorting - sorts by first character
+//lexical sorting - sorts by first character
+let arrNum = [30, 5, 100, 20]
+arrNum.sort()
 console.log(arrNum)
 
-arrNum.sort((a,b) => a-b);
-/*
-10-1 = 9 > 0 - b first
-10-21= -11 <0 - a first
-21-2=19
-2-2=0 = 0 - keep order
-*/
-console.log(arrNum)
+// Ascending sort
+arrNum.sort((a, b) => a - b);
+console.log("Ascending sort",arrNum)
 
-/* a-b - >0  - b should come first
-   a-b - <0 - a should come first
-   a-b - =0 - maintain order 
+/* 
+   a-b - positive - swap the order
+   a-b - negative - keep the order
+   a-b - = 0      - keep the order
 */
 
-
+// Descending sort
+arrNum.sort((a, b) => b - a);
+console.log("Descending sort",arrNum)
+/* 
+   b-a - positive - swap the order
+   b-a - negative - keep the order
+   b-a - 0        - keep the order
+*/

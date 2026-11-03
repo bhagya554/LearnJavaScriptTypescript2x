@@ -8,7 +8,7 @@ console.log(result1)
 
 //every and some
 console.log("***Every****")
-let s = [80,90,89].every(a => a>=70)//all shoukd satisfy - true
+let s = [80,90,89].every(a => a>=70)//all should satisfy - true
 console.log(s)
 s=[56,78,80].every(a=>a>70)
 console.log(s)

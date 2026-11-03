@@ -13,6 +13,6 @@ switch (responseCode) {
         console.log("404 Not found!");
         break;
     default:
-        console.log("Not status code match");
+        console.log("No status code match");
 
 }

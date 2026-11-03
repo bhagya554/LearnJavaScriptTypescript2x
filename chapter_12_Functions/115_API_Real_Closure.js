@@ -1,7 +1,7 @@
 function makeRetryTracker(max){
     let attempts=0
     function tryAgain(testName){
-        attempts++;
+        attempts++;//1
         if(attempts>max){
             return `${testName} exceeded max retries (${max})`
         }

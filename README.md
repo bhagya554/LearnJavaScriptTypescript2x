@@ -16,7 +16,7 @@ A learning repository for JavaScript and TypeScript fundamentals — from basic 
 - **[Chapter 10: Loops](chapter_10_Loops/)** — `for`, `while`, `do...while`, and loop control with `break`/`continue`
 - **[Chapter 11: Arrays](chapter_11_Arrays/)** — Creating, accessing, modifying, searching, iterating, transforming, sorting, slicing, concatenating, and validating arrays
 - **[Chapter 12: Functions](chapter_12_Functions/)** — Function definition and calling, the 4 function types, function expressions, arrow functions, IIFEs, default/rest parameters, spread, scope, closures, higher-order and pure functions
-- **[Chapter 13: Strings](chapter_13_Strings/)** — String creation, properties, searching, substrings, transforming, replacing, concatenation, splitting, joining, and conversion
+- **[Chapter 13: Strings](chapter_13_Strings/)** — String creation, properties, searching, substrings, transforming, replacing, concatenation, splitting, joining, conversion, and a string methods cheat sheet
 - **[Chapter 14: Objects](chapter_14_Objects/)** — Object creation, access, modification, destructuring, spread, getters/setters, primitive vs reference types
 - **[Chapter 15: 2D Arrays](chapter_15_2D_Array/)** — Two-dimensional arrays, nested iteration (row-wise), functional transforms (`map` + `reduce`, `includes`), star patterns
 - **[Chapter 16: Callback Functions](chapter_16_CallBack_Function/)** — Synchronous and asynchronous callbacks, callback hell, callbacks with parameters and return values

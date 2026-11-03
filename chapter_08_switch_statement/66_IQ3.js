@@ -2,11 +2,11 @@ let x = 10;
 switch (x) {
     case 10:
         let b1 = 1;
-        console.log(b1);
+        console.log("b1:", b1);
         break;
     case 10:
         let b2 = 2;
-        console.log(b2);
+        console.log("b2:", b2);
         break;
     default:
         console.log("d");

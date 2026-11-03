@@ -22,12 +22,12 @@ splice                                  | slice
 [args] (start,deleteCount,itemsToInsert)| (start,end) - end exclusive     
 */
 console.log("****Slice Example***")
-let arrNum=[10,20,30,40,50]
-let s1=arrNum.slice(1,4)
+let arrNum = [10, 20, 30, 40, 50]
+let s1 = arrNum.slice(1, 4)
 console.log(arrNum)
 console.log(s1)
 
 console.log("****Splice Example*****")
-let s2=arrNum.splice(1,2,45,67)
+let s2 = arrNum.splice(1, 2, 45, 67)
 console.log(arrNum)
 console.log(s2)

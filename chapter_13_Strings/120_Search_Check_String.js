@@ -7,8 +7,8 @@ console.log(url.startsWith("https"));//true
 console.log(url.endsWith("true"));//true
 
 //indexOf/lastIndexOf
-console.log(url.indexOf("s"))
-console.log(url.lastIndexOf("n"))
+console.log(url.indexOf("staging"))
+console.log(url.lastIndexOf("n?"))
 
 console.log(url.indexOf("nothere"))//-1
 console.log(url.indexOf("x"))//-1

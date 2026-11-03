@@ -10,7 +10,7 @@ if (undefined) console.log("Won't print")
 if (0) console.log("Won't print")
 
 // ANY NUMBER = 1,2,,3,34,32,2,- TRUTH
-// 0= FALSE   
+// 0,""= FALSE   
 
 let name=0;
 if(name){

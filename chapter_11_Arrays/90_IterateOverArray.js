@@ -5,7 +5,7 @@ for(let i=0;i<tests.length;i++){
 }
 
 console.log("--------Using for of -------")
-for(test of tests){
+for(let test of tests){
     console.log(test)
 }
 
@@ -15,9 +15,9 @@ tests.forEach((value,index)=>{
 })
 
 
-
 let students=["methis","senthils","ajay","rahul"]
 console.log("--------Using for .. in-------")
 for(let stu in students){ //in == index
     console.log(stu, "--->",students[stu])
 }
+
