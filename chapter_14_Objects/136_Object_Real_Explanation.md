@@ -24,6 +24,29 @@ This line sets the value of `retryCount` by reading an environment variable and 
 ### 3. `parseInt(..., 10)`
 
 - Converts the string value into an integer using base 10.
+- Base 10 = decimal system (digits 0-9), the everyday number system.
+
+#### Base 10 examples
+
+```js
+parseInt('3', 10);     // 3
+parseInt('42', 10);    // 42
+parseInt('08', 10);    // 8   (decimal, leading zero ignored)
+parseInt('10', 10);    // 10  (ten)
+parseInt('5abc', 10);  // 5   (stops at first non-digit)
+parseInt('abc', 10);   // NaN (no digits)
+```
+
+#### Why pass `10`? Other bases give different results
+
+```js
+parseInt('10', 10);  // 10 -> base 10 (decimal)
+parseInt('10', 2);   // 2  -> base 2  (binary)
+parseInt('10', 8);   // 8  -> base 8  (octal)
+parseInt('10', 16);  // 16 -> base 16 (hex)
+```
+
+Always pass `10` so the result is predictable.
 
 ---
 

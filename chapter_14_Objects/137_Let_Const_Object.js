@@ -3,8 +3,9 @@ let config1 = { browser: "Chrome", timeout: 3000 };
 config1.browser = "Firefox";
 config1.timeout = 5000;
 config1.retries = 2;
-console.log(config1);
+console.log(config1);//{ browser: 'Firefox', timeout: 5000, retries: 2 }
 
+//reassignment allowed
 config1 = { browser: "Safari" };
 console.log(config1);
 
@@ -18,5 +19,5 @@ config.timeout = 5000;
 config.retries = 2;
 console.log(config);
 
-//config = { browser: "Safari" };
-console.log(config);
+//config = { browser: "Safari" }; - TypeError: Assignment to constant variable.
+//console.log(config);

@@ -1,31 +1,32 @@
-const user={
-    name:"John",
-    age:30,
-    "email id":"john@example.com"
+const user = {
+    name: "John",
+    age: 30,
+    "email id": "john@example.com"
 }
 
 console.log(user)
 console.log(user.name)
 console.log(user["age"])
 
-
-const ageVal="age"
+//Dynamic property access
+const ageVal = "age"
 console.log(user[ageVal])
 
-const emailKey="email id"
+const emailKey = "email id"
 console.log(user[emailKey])
 
-user.city="NYE"
-user.age=56
+//Adding/Modifying properties
+user.city = "NYE"
+user.age = 56
 
 console.log(user)
 
-let obj1={name:"Login"}
-console.log(Object.getOwnPropertyDescriptor(obj1,"name"))
+let obj1 = { name: "Login" }
+console.log(Object.getOwnPropertyDescriptor(obj1, "name"))
 
 // {
-    // value: 'Login',
-    // writable: true,
-    // enumerable: true,
-    // configurable: true
+// value: 'Login',
+// writable: true,
+// enumerable: true,
+// configurable: true
 //   }

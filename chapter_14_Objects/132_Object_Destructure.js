@@ -1,12 +1,11 @@
-const user={name1:"John",age:30,city:"NYC"}
+const user = { name1: "John", age: 30, city: "NYC" }
 
 //Basic destructuring
-const {name1,age}=user
+const { name1, age } = user
 //const {age,name1}=user - if you change order as well it works
 console.log(name1)
 console.log(age)
-let city=user.city
-console.log(city)
+
 
 /*
 Because:
@@ -42,14 +41,14 @@ Happens at runtime     |    Happens at load time
 //We can rename the keys(variables) as well 
 console.log("rename variables")
 console.log("----------")
-const {name1:userName,age:userAge}=user
+const { name1: userName, age: userAge } = user
 console.log(userName)
 console.log(userAge)
 
 //Assigning Default value
 console.log("Assigning default value")
 console.log("------------")
-const {country="Newze land"}=user
+const { country = "New zealand" } = user
 console.log(country)
 console.log(user) //{ name1: 'John', age: 30, city: 'NYC' }
 
@@ -59,17 +58,16 @@ console.log(user) //{ name1: 'John', age: 30, city: 'NYC' }
 const updatedUser = { ...user, country: "Newze land" };
 console.log(updatedUser);
 
+console.log(user)
 
-//SyntaxError: Identifier 'city' has already been declared
-//when we try to assign default value to already declared identifier(variable) - it gives above error
-//const {city="Tokyo"}=user
-//console.log(city)
+const { city = "hyderabad" } = user;
+console.log(city)
 
-const data={
-    user : {
+const data = {
+    user: {
         name: "John",
         address: {
-            city:"NYC"
+            city: "NYC"
         }
     }
 }

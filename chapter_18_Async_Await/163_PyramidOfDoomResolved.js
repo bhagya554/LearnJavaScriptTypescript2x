@@ -7,10 +7,11 @@ function openBrowser() {
 
 
 function goToLogin() {
-    return new Promise(function (resolve, reject) {
-        //code to open login page
-        resolve("Opened Login page")
-    })
+    return Promise.resolve("Opened Login page")
+    // return new Promise(function (resolve, reject) {
+    //     //code to open login page
+    //     resolve("Opened Login page")
+   // })
 }
 
 

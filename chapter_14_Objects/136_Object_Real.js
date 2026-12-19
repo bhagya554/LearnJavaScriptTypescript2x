@@ -30,7 +30,8 @@ const config={
 }
 
 
-/* retryCount:parseInt(process.env.RETRY_COUNT||'3',10) - Step-by-step explanation
+/* retryCount:parseInt(process.env.RETRY_COUNT||'3',10) - 
+Step-by-step explanation
 1. process.env.RETRY_COUNT
 
 Reads the environment variable named RETRY_COUNT.

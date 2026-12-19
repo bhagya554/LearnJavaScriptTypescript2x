@@ -24,7 +24,7 @@ const emp1 = {
     name: "giri",
     id: 345
 }
-for (const key of Object.keys(emp1)) {//key returns "name","id"
+for (const key of Object.keys(emp1)) {//key returns "name","id"]
     console.log(`Key: ${key} --- Value: ${emp1[key]}`)
 }
 
